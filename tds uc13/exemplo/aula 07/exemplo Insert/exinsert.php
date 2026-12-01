@@ -12,7 +12,6 @@
   $query = 'insert into cliente (nome,endereco) values ($1, $2)';
   
   
-  
   $stmt = pg_prepare($conn, "insert_query", $query);
 
 if ($stmt) {

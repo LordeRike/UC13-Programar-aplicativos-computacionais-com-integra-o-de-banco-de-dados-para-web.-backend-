@@ -12,7 +12,21 @@
     <main>
         <fieldset>
             <legend><strong>Atualizar Produto:</strong></legend>
-            <form action="../update.php" method="post"></form>
+            <form action="../update.php" method="post">
+                <label for="update">Digite o ID do item:</label><br>
+                <input type="number" name="update" id="update"><br><br>
+
+                <label for="descricao">Nova descrição:</label><br>
+                <input type="text" name="descricao" id="descricao"><br><br>
+
+                <label for="valor">Novo valor:</label><br>
+                <input type="number" name="valor" id="valor"><br><br>
+
+                <label for="qtd">Nova quantidade:</label><br>
+                <input type="number" name="qtd" id="qtd"><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
         </fieldset>
 
     </main>

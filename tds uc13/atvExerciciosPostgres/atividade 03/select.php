@@ -5,6 +5,7 @@
 
     $listar = "%" . $_POST["listar"] . "%";
     $query = "SELECT id, descricao, valor, quantidade FROM produto WHERE descricao ILIKE $1";
+    $voltar = '"../listar.html"';
 
     $stmt = pg_prepare($conn, "select_query", $query);
     $result = pg_execute($conn, "select_query", array($listar));
@@ -31,11 +32,13 @@
             echo "<td>" . htmlspecialchars($row['valor']) . "</td>";
             echo "<td>" . htmlspecialchars($row['quantidade']) . "</td>";
             echo "</tr>";
+            
         }
     } else {
         echo "<tr><td colspan='4'>Nenhum resultado encontrado.</td></tr>";
     }
     
     echo "</table>"; 
+    echo '<br><br><a href="index.html"><button type="button">Voltar ao Início</button></a>';
     pg_close($conn);
 ?>

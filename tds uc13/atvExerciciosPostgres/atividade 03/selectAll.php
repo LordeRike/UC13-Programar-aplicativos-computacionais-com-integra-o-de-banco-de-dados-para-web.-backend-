@@ -44,5 +44,6 @@
         }
     }
     echo "</table>";
+    echo '<br><br><a href="index.html"><button type="button">Voltar ao Início</button></a>';
     pg_close($conn);
 ?>
